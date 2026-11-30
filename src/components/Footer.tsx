@@ -28,21 +28,58 @@ const Footer = () => {
           </p>
 
           {/* Contact Info */}
-          <div className="space-y-3">
-            <div className="flex items-center space-x-3">
-              <Phone className="w-5 h-5 text-energy" />
-              <span className="text-lg text-primary-foreground/80">+55 (21) 3736-3848</span>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <h4 className="font-semibold text-base uppercase tracking-wider text-energy mb-2">Brasil</h4>
+              <div className="space-y-2 text-base text-primary-foreground/80">
+                <div className="flex items-start space-x-2.5">
+                  <MapPin className="w-4 h-4 text-energy mt-1 flex-shrink-0" />
+                  <span>
+                    Rio de Janeiro<br />
+                    Praia Botafogo 228, andar 16<br />
+                    22250-145
+                  </span>
+                </div>
+                <div className="flex items-center space-x-2.5">
+                  <Phone className="w-4 h-4 text-energy flex-shrink-0" />
+                  <a href="tel:+552137363848" className="hover:text-white transition-colors">
+                    +55 (21) 3736-3848
+                  </a>
+                </div>
+                <div className="flex items-center space-x-2.5">
+                  <Mail className="w-4 h-4 text-energy flex-shrink-0" />
+                  <a href="mailto:sales@swifuelactivator.com" className="hover:text-white transition-colors break-all">
+                    sales@swifuelactivator.com
+                  </a>
+                </div>
+              </div>
             </div>
-            <div className="flex items-center space-x-3">
-              <Mail className="w-5 h-5 text-energy" />
-              <span className="text-lg text-primary-foreground/80">sales@swifuelactivator.com</span>
-            </div>
-            <div className="flex items-center space-x-3">
-              <MapPin className="w-5 h-5 text-energy" />
-              <span className="text-lg text-primary-foreground/80">Rio de Janeiro
 
-                Praia Botafogo 228, andar 16
-                22250-145</span>
+            <div>
+              <h4 className="font-semibold text-base uppercase tracking-wider text-energy mb-2">Estados Unidos</h4>
+              <p className="font-semibold text-base text-primary-foreground">POWERMAR</p>
+              <p className="text-sm text-primary-foreground/80 mb-2">Jacques J. Marcotte</p>
+              <div className="space-y-2 text-base text-primary-foreground/80">
+                <div className="flex items-start space-x-2.5">
+                  <MapPin className="w-4 h-4 text-energy mt-1 flex-shrink-0" />
+                  <span>
+                    6050 Peachtree Parkway Suite 240-102<br />
+                    Peachtree Corners, GA 30092 USA
+                  </span>
+                </div>
+                <div className="flex items-center space-x-2.5">
+                  <Phone className="w-4 h-4 text-energy flex-shrink-0" />
+                  <a href="tel:+14044314943" className="hover:text-white transition-colors">
+                    +1 404 431 4943
+                  </a>
+                </div>
+                <div className="flex items-center space-x-2.5">
+                  <Mail className="w-4 h-4 text-energy flex-shrink-0" />
+                  <a href="mailto:jacques@powermar.net" className="hover:text-white transition-colors break-all">
+                    jacques@powermar.net
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </div>

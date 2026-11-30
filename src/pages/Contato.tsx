@@ -113,7 +113,7 @@ const Contato = () => {
                     <label htmlFor="telefone" className="block text-[0.9375rem] font-medium text-foreground mb-2">
                       Telefone
                     </label>
-                    <Input id="telefone" type="tel" placeholder="(11) 99999-9999" />
+                    <Input id="telefone" type="tel" placeholder="(21) 99999-9999" />
                   </div>
                 </div>
 
@@ -160,40 +160,63 @@ const Contato = () => {
               </h2>
               
               <div className="space-y-6 mb-8">
-                <div className="flex items-start space-x-4">
-                  <Phone className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-semibold text-lg">Telefone</h3>
-                    <p className="text-muted-foreground">+55 (11) 9999-9999</p>
-                    <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">
-                      Seg-Sex: 8h às 18h | Sáb: 8h às 12h
-                    </p>
-                  </div>
-                </div>
+                <Card className="border-primary/20">
+                  <CardHeader className="pb-3">
+                    <CardTitle className="text-xl">Brasil — Rio de Janeiro</CardTitle>
+                    <CardDescription>Escritório Brasil</CardDescription>
+                  </CardHeader>
+                  <CardContent className="space-y-3 text-muted-foreground">
+                    <div className="flex items-start space-x-3">
+                      <MapPin className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+                      <span>
+                        Praia Botafogo 228, andar 16<br />
+                        Rio de Janeiro, 22250-145
+                      </span>
+                    </div>
+                    <div className="flex items-center space-x-3">
+                      <Phone className="w-5 h-5 text-primary flex-shrink-0" />
+                      <a href="tel:+552137363848" className="hover:text-primary transition-colors">
+                        +55 (21) 3736-3848
+                      </a>
+                    </div>
+                    <div className="flex items-center space-x-3">
+                      <Mail className="w-5 h-5 text-primary flex-shrink-0" />
+                      <a href="mailto:sales@swifuelactivator.com" className="hover:text-primary transition-colors">
+                        sales@swifuelactivator.com
+                      </a>
+                    </div>
+                  </CardContent>
+                </Card>
 
-                <div className="flex items-start space-x-4">
-                  <Mail className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-semibold text-lg">E-mail</h3>
-                    <p className="text-muted-foreground">contato@swifuelactivator.com</p>
-                    <p className="text-[0.9375rem] text-muted-foreground leading-relaxed">
-                      Resposta em até 24h
-                    </p>
-                  </div>
-                </div>
+                <Card className="border-primary/20">
+                  <CardHeader className="pb-3">
+                    <CardTitle className="text-xl">Estados Unidos — POWERMAR</CardTitle>
+                    <CardDescription>Jacques J. Marcotte</CardDescription>
+                  </CardHeader>
+                  <CardContent className="space-y-3 text-muted-foreground">
+                    <div className="flex items-start space-x-3">
+                      <MapPin className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
+                      <span>
+                        6050 Peachtree Parkway Suite 240-102<br />
+                        Peachtree Corners, GA 30092 USA
+                      </span>
+                    </div>
+                    <div className="flex items-center space-x-3">
+                      <Phone className="w-5 h-5 text-primary flex-shrink-0" />
+                      <a href="tel:+14044314943" className="hover:text-primary transition-colors">
+                        +1 404 431 4943
+                      </a>
+                    </div>
+                    <div className="flex items-center space-x-3">
+                      <Mail className="w-5 h-5 text-primary flex-shrink-0" />
+                      <a href="mailto:jacques@powermar.net" className="hover:text-primary transition-colors">
+                        jacques@powermar.net
+                      </a>
+                    </div>
+                  </CardContent>
+                </Card>
 
-                <div className="flex items-start space-x-4">
-                  <MapPin className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
-                  <div>
-                    <h3 className="font-semibold text-lg">Endereço</h3>
-                    <p className="text-muted-foreground">
-                      Av. das Indústrias, 1234<br />
-                      São Paulo - SP, 01234-567
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start space-x-4">
+                <div className="flex items-start space-x-4 pt-2">
                   <Clock className="w-6 h-6 text-primary mt-1 flex-shrink-0" />
                   <div>
                     <h3 className="font-semibold text-lg">Horário de Atendimento</h3>

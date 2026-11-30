@@ -90,7 +90,7 @@ Mantém os artigos no array tipado `blogPosts: BlogPost[]` com renderização co
 ### `Contato.tsx` (`/contato`)
 1. **Cards de Opções**: *Demonstração*, *Orçamento*, *Consultoria*, *Suporte*.
 2. **Formulário de Contato**: Campos `nome`*, `empresa`, `email`*, `telefone`, `assunto` (`select`), `mensagem`* e botão *Enviar Mensagem*.
-3. **Informações de Contato & Card Lateral**: Exibe telefone, e-mail, endereço, horário de atendimento e botão *Agendar Reunião*.
+3. **Informações de Contato & Card Lateral**: Exibe cards com as duas localidades oficiais — **Brasil (Rio de Janeiro)** (`Praia Botafogo 228, andar 16, Rio de Janeiro, 22250-145`, `+55 (21) 3736-3848`, `sales@swifuelactivator.com`) e **Estados Unidos (POWERMAR)** (`Jacques J. Marcotte`, `6050 Peachtree Parkway Suite 240-102, Peachtree Corners, GA 30092 USA`, `+1 404 431 4943`, `jacques@powermar.net`) — além de horário de atendimento e botão *Agendar Reunião*.
 
 ---
 
@@ -106,7 +106,7 @@ Mantém os artigos no array tipado `blogPosts: BlogPost[]` com renderização co
   - Imagem de fundo `src/assets/hero-industrial.jpg` com gradiente `from-primary/90 via-primary/70 to-transparent`.
   - Título principal com gradiente `from-energy to-action`, dois botões de ação, grid de 3 destaques (*Economia de Combustível*, *Aumento de Performance*, *Redução de Emissões*) e indicador de scroll animado.
 - **`Footer.tsx`**:
-  - Fundo verde (`bg-primary text-primary-foreground`), símbolo `/uploads/22b02be1-de67-4b06-b5da-c5085b6181a3.png`, contatos institucionais (`+55 (21) 3736-3848`, `sales@swifuelactivator.com`, `Rio de Janeiro — Praia Botafogo 228, andar 16, 22250-145`), links rápidos, certificações (*ASG Analytik-Service AG* e *EN590*) e barra inferior com copyright `© 2024` e links `/privacidade` e `/termos`.
+  - Fundo verde (`bg-primary text-primary-foreground`), símbolo `/uploads/22b02be1-de67-4b06-b5da-c5085b6181a3.png`, contatos institucionais organizados em duas localidades — **Brasil** (`Rio de Janeiro, Praia Botafogo 228, andar 16, 22250-145`, `+55 (21) 3736-3848`, `sales@swifuelactivator.com`) e **Estados Unidos** (`POWERMAR`, `Jacques J. Marcotte`, `6050 Peachtree Parkway Suite 240-102, Peachtree Corners, GA 30092 USA`, `+1 404 431 4943`, `jacques@powermar.net`) — links rápidos, certificações (*ASG Analytik-Service AG* e *EN590*) e barra inferior com copyright `© 2024` e links `/privacidade` e `/termos`.
 
 ### Componentes de Animação (`src/components/animations/`)
 
@@ -200,9 +200,8 @@ Durante a análise completa do código, foram identificados os seguintes pontos 
    - `Index.tsx` (linhas 51, 328, 332): Botões *"Conheça Nossa Tecnologia"*, *"Solicitar Teste Gratuito"* e *"Falar com Especialista"*.
    - `Blog.tsx` (linha 401): Botão *"Solicitar Demonstração"* no rodapé do artigo.
    - `Contato.tsx` (linha 219): Botão *"Agendar Reunião"*.
-3. **Formulário e Dados de Contato em `Contato.tsx` vs. `Footer.tsx`**:
+3. **Formulário de Contato e Copyright**:
    - O `<form>` em `Contato.tsx` (linha 89) não possui manipulador `onSubmit` nem integração com backend, serviço de e-mail ou WhatsApp.
-   - Os dados em `Contato.tsx` parecem placeholders genéricos de São Paulo (`+55 (11) 9999-9999`, `contato@swifuelactivator.com`, `Av. das Indústrias, 1234 — São Paulo - SP, 01234-567`), enquanto o `Footer.tsx` traz dados específicos do Rio de Janeiro (`+55 (21) 3736-3848`, `sales@swifuelactivator.com`, `Praia Botafogo 228, andar 16 — 22250-145`). Alinhar qual é o oficial.
    - No `Footer.tsx` (linha 88), o ano do copyright está como `© 2024`.
 4. **Rotas quebradas / incompletas**:
    - `Footer.tsx` (linhas 91 e 94) possui links para `/privacidade` e `/termos`, mas essas rotas não existem em `src/App.tsx` e levam à página `404` (`NotFound.tsx`).
